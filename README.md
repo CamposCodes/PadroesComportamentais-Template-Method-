@@ -43,6 +43,7 @@ O diagrama abaixo representa a arquitetura do projeto, destacando a aplicação 
   <img src="./TemplateMethod.png" alt="Diagrama de Classe - Template Method" width="800"/>
 </p>
 
+
 ## 🚀 Funcionalidades <a name="funcionalidades"></a>
 ### Sistema de Exportação de Dados Implementado
 - **ExportadorDados**: Classe abstrata que define o template method `exportar()`
